@@ -1,0 +1,33 @@
+{
+ "n": 3270,
+ "name": "Bladesmithing Project Planner",
+ "function": "plans how much blade steel a bladesmithing project needs, with waste allowance and cost",
+ "palette": "#cbd5e1",
+ "layout": "bench",
+ "port": 32700,
+ "defaults": [
+  12.0,
+  0.35,
+  10.0,
+  32.0
+ ],
+ "result": [
+  5.0,
+  160.0,
+  4.2,
+  40.0
+ ],
+ "inputs": [
+  "Pieces to make",
+  "Material per piece (yield units)",
+  "Waste allowance (%)",
+  "Price per unit of blade steel"
+ ],
+ "outputs": [
+  "kg to buy",
+  "Material cost",
+  "Gross material (yield units)",
+  "Bench hours"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M18 96 #cbd5e150 60 82 30 108 12 #cbd5e1104 48 78 86 40 102Z\" fill=\"#cbd5e1\"/><rect x=\"10\" y=\"92\" width=\"30\" height=\"10\" rx=\"5\" fill=\"#cbd5e1\" transform=\"rotate(-38 25 97)\"/></svg>"
+}
