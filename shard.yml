@@ -1,0 +1,10 @@
+name: ara3270
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Bladesmithing Project Planner — plans how much blade steel a bladesmithing project needs, with waste allowance and cost (ARA 3270, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3270:
+    main: src/main.cr
